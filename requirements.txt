@@ -1,0 +1,13 @@
+﻿# requirements.txt — 이 파일 이름을 requirements.txt 로 바꾸고, 우리 팀이 쓰지 않는 줄은 지운다
+# 실제 버전으로 고정하려면:  python check_demo.py --freeze  → 나온 줄을 붙여 넣는다
+langgraph>=1
+langchain>=1
+langchain-openai
+langchain-community
+openai
+python-dotenv
+streamlit
+Brotli>=1.2.0
+# 13주차 눈(사진)을 쓰면
+pillow
+# 13주차 값싼 눈(YOLO)을 쓰면 (약 300MB · 없어도 앱은 돈다)
